@@ -4,8 +4,14 @@
 }
 
 body {
-    background-image: url(./background.jpg);
-    background-size: cover ;
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url(./background.jpg);
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
     color: #573A37;
 }
 
@@ -15,11 +21,11 @@ body {
     padding: 24px;
     background-color: #F1ECC6;
     border-radius: 24px;
-    margin: 48px auto;
+    margin: 48px auto 28px;
 }
 
 img {
-    border: 16px;
+    border-radius: 16px;
 }
 
 h1 {
@@ -31,6 +37,12 @@ h2 {
     font-size: 24px;
 }
 
-h1,h2 {
+h1, h2 {
     color: #291B1A;
+}
+
+footer {
+    color: #F1ECC6;
+    text-align: center;
+    padding-bottom: 48px;
 }
